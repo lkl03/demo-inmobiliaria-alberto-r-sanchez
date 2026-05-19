@@ -1,2 +1,7 @@
-# demo-inmobiliaria-alberto-r-sanchez
-Demo web para INMOBILIARIA ALBERTO R. SÁNCHEZ — diseñada por eterlab.
+# INMOBILIARIA ALBERTO R. SÁNCHEZ
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
